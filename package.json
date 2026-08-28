@@ -1,0 +1,12 @@
+{
+  "name": "gym-simple-ms",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "electron:dev": "npm --prefix frontend run electron:dev",
+    "build": "npm --prefix frontend run build",
+    "build:exe": "npm --prefix frontend run build:exe",
+    "build:mac": "npm --prefix frontend run build:mac"
+  }
+}
