@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+*/node_modules
+
+# Build outputs
+dist
+dist-ssr
+*/dist
+*/dist-ssr
+
+# Electron release packages (large binaries - not tracked in git)
+release
+*/release
+*.exe
+*.7z
+*.blockmap
+*.dmg
+*.AppImage
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS and Editor files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
